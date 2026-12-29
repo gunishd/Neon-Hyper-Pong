@@ -3,7 +3,7 @@
 🕹️ *NEON HYPER PONG* — Live in your browser!
 A retro synthwave arcade Pong experiment by *No CD Gaming* (co-built & playtested with AI).
 
-👉 *Play now:* https://github.io
+👉 *Play now:* https://github.io](https://gunishd.github.io/Neon-Hyper-Pong/)
 
 *What's inside:*
 • *Hyper Mode (10, 20, or 30 Lives):* 80-second matches with 9 drifting power-ups — including a *Twin-Wing X-Wing Fighter* that lets you fly up to the center line and fire powerballs
